@@ -17,3 +17,11 @@ Uber's data team aims to optimize driver placement to reduce user wait times, wh
 ## Key Deliverables
 * Comparison of clustering performance (K-Means vs DBSCAN).
 * Interactive maps pinpointing optimal driver locations based on the day of the week.
+
+---
+Auteure : Stérenn GÉLÉOC 
+
+Projet réalisé dans le cadre de la certification CDSD (Concepteur Développeur en Science des Données) \
+Bloc 3 - Analyse prédictive de données structurées par l'intelligence artificielle
+
+JEDHA | Fullstack Data Science - Unsupervised Machine Learning | 2025
